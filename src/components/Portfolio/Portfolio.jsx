@@ -3,6 +3,11 @@ import { ProjectList } from "../ProjectList/ProjectList";
 import { Toolbar } from "../Toolbar/Toolbar";
 import { data } from "../../db/db";
 
+
+data.forEach((_, index) => {
+    data[index].key = index + "-" + data[index].category;
+})
+
 export class Portfolio extends Component {
     state = {
         selected: "All"
